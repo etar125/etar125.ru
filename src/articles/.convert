@@ -14,7 +14,7 @@ set blogdescription "Просто мои статьи"
 
 set spisok "# $blogname
 
-\[RSS Feed\](/$dir/rss.xml)  
+\[RSS Feed\](/$blogolink/rss.xml)  
 
 "
 
