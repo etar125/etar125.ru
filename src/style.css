@@ -6,13 +6,12 @@ body {
 }
 
 code {
-    word-break: break-all;
     font-family: Cousine, Courier New, monospace;
-    background-color: 1D1E22;
+    background-color: #1D1E22;
 }
 
 pre {
-    background-color: 1D1E22;
+    background-color: #1D1E22;
     line-height: normal;
 }
 
