@@ -17,13 +17,12 @@ XTechi, Varinosik, may75k/may7k и др.
 *Lenovo ThinkCentre M79*  
 **CPU**: AMD A10 PRO-7800B  
 **GPU**: AMD Radeon R7 (iGPU)  
-**RAM**: 8GBx1 DDR3  
+**RAM**: 8GB+2GB DDR3  
 **SSD**: 120GBx2  
 **OS**: Void Linux glibc  
-**WM**: i3 (на XLibre)  
-Обоина - WinXP Autumn.
+**WM**: i3 (на XLibre)
 
-!![Рабочий стол](https://etar125.ru/media/newdesk.jpg)
+!![Рабочий стол](https://etar125.ru/media/newdesk2.jpg)
 
 # Программирование
 
