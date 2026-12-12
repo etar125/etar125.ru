@@ -1,11 +1,11 @@
 #!/bin/env tclsh
 # etar125's blog generator for ssgc
-# v0.26.7_31
+# v0.26.12_12
 
 set dir [lindex $argv 0]
 set md_handler [list n1md]
 
-set version "0.26.7_31"
+set version "0.26.12_12"
 
 set blogname "Мои статьи"
 set blogolink "/articles"
@@ -14,9 +14,22 @@ set blogdescription "Просто мои статьи"
 
 set spisok "# $blogname
 
-\[RSS Feed\](/$blogolink/rss.xml)  
+\[RSS Feed\]($blogolink/rss.xml)  
+\[В виде ленты\]($blogolink/lenta.html)
 
 "
+
+set lenta "<h1>$blogname</h1>
+
+<p><a href=\"$blogolink/rss.xml\">RSS Feed</a><br>
+<a href=\"$blogolink/\">В виде списка</a></p>
+
+<hr class=\"blog\">
+
+<div class=\"main\">
+<div class=\"blog\">
+"
+
 
 
 set rss_feed "<?xml version=\"1.0\" encoding=\"UTF-8\"?>
@@ -100,7 +113,7 @@ $line
     close $fhp
     set sv [split $fh "\n"]
     set fh [join [lrange $sv 1 end-2] "\n"]
-    set fh2 [join [lrange $sv 7 end-2] "\n"]
+    set fh2 [join [lrange $sv 3 end-2] "\n"]
     
     append rss_feed "<item>
   <title><!\[CDATA\[$name\]\]></title>
@@ -111,6 +124,9 @@ $line
 </item>
 "
     append spisok "\[$name\]($blogolink/${newroot}.html) $date  
+"
+    append lenta "$fh
+<hr class=\"blog\">
 "
 }
 
@@ -128,3 +144,7 @@ file delete $dir/index.md
 set _rss [open $dir/rss.xml w]
 puts $_rss $rss_feed
 close $_rss
+
+set _lenta [open $dir/lenta.html w]
+puts $_lenta $lenta
+close $_lenta
