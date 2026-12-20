@@ -22,7 +22,7 @@ XTechi, Varinosik, may75k/may7k и др.
 **OS**: Void Linux glibc  
 **WM**: i3 (на XLibre)
 
-!![Рабочий стол](https://etar125.ru/media/newdesk2.jpg)
+!![Рабочий стол]({{media}}/newdesk2.jpg)
 
 # Программирование
 
