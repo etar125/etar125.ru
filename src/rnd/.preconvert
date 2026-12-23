@@ -1,0 +1,4 @@
+#!/bin/sh
+d="$1"
+./e1sng $d/screenshots.tt > $d/screenshots.md
+# rm $d/screenshots.tt
