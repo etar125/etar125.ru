@@ -22,7 +22,7 @@
 
 #define YEARS 10
 #define MINYEAR 2025
-#define VERSION "0.1.1"
+#define VERSION "0.1.2"
 
 char *months[] =
 { "Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август",
@@ -169,11 +169,9 @@ int main(int argc, char **argv)
         else
         { continue; } }
       printf("?opt id y%dm%d\n## %s\n\n", i + MINYEAR, i, months[i]);
-      for (k = MONTH.pos - 1; k >= 0; k--)
+      for (k = 0; k < MONTH.pos; k++)
       { printf("%s %s\n!![img]({{media}}/screenshots/%s.jpg)\n\n",
-               SSHOT.desc, SSHOT.date, SSHOT.filename);
-        if (k == 0)
-        { break; } }
+               SSHOT.desc, SSHOT.date, SSHOT.filename); }
       if (j == 0)
       { break; } }
     if (i == 0)
